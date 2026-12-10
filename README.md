@@ -9,8 +9,8 @@ Planilha de controle financeiro pessoal com automações em Google Apps Script. 
 
 ## Link da planilha modelo
 
-- **Modelo (somente leitura):** em breve
-- **Fazer uma cópia gratuita:** em breve
+- **Modelo (somente leitura):** [docs.google.com/spreadsheets/d/1G4x5UXOWNy7St7kqR33-nnGCiEqys_4MQwsy3PLogSY](https://docs.google.com/spreadsheets/d/1G4x5UXOWNy7St7kqR33-nnGCiEqys_4MQwsy3PLogSY/edit)
+- **Fazer uma cópia gratuita:** [docs.google.com/spreadsheets/d/1G4x5UXOWNy7St7kqR33-nnGCiEqys_4MQwsy3PLogSY/copy](https://docs.google.com/spreadsheets/d/1G4x5UXOWNy7St7kqR33-nnGCiEqys_4MQwsy3PLogSY/copy)
 
 Cada pessoa deve usar a própria cópia. Os dados e as automações ficam isolados na planilha de cada usuário.
 
@@ -42,11 +42,10 @@ Cada pessoa deve usar a própria cópia. Os dados e as automações ficam isolad
 
 - O ano inicial da planilha modelo é 2027. Alterá-lo ainda não é automático.
 - O ciclo financeiro é fixo no modelo. Personalização de nome e ciclo ainda não está disponível.
-- Capturas de tela com dados fictícios: em breve.
 
 ## Privacidade
 
-A planilha e o script ficam na sua conta Google. O projeto não inclui credenciais, IDs de planilhas pessoais nem dados financeiros reais.
+A planilha e o script ficam na sua conta Google. O projeto não inclui credenciais, IDs de planilhas pessoais nem dados financeiros reais. A planilha modelo está publicada com acesso de leitor para qualquer pessoa com o link, sem dados pessoais.
 
 ## Licença
 
@@ -67,8 +66,8 @@ A personal finance spreadsheet with Google Apps Script automations. No installat
 
 ## Template link
 
-- **Template (view only):** coming soon
-- **Make a free copy:** coming soon
+- **Template (view only):** [docs.google.com/spreadsheets/d/1G4x5UXOWNy7St7kqR33-nnGCiEqys_4MQwsy3PLogSY](https://docs.google.com/spreadsheets/d/1G4x5UXOWNy7St7kqR33-nnGCiEqys_4MQwsy3PLogSY/edit)
+- **Make a free copy:** [docs.google.com/spreadsheets/d/1G4x5UXOWNy7St7kqR33-nnGCiEqys_4MQwsy3PLogSY/copy](https://docs.google.com/spreadsheets/d/1G4x5UXOWNy7St7kqR33-nnGCiEqys_4MQwsy3PLogSY/copy)
 
 Each person should use their own copy. Data and automations stay isolated in each user's spreadsheet.
 
@@ -100,11 +99,10 @@ Each person should use their own copy. Data and automations stay isolated in eac
 
 - The template's start year is 2027. Changing it is not automatic yet.
 - The financial cycle is fixed in the template. Customizing the name and cycle is not available yet.
-- Screenshots with sample data: coming soon.
 
 ## Privacy
 
-The spreadsheet and script live in your Google account. This project contains no credentials, no personal spreadsheet IDs, and no real financial data.
+The spreadsheet and script live in your Google account. This project contains no credentials, no personal spreadsheet IDs, and no real financial data. The template spreadsheet is shared as view-only for anyone with the link, with no personal data.
 
 ## License
 
